@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html> lang="vi">
+<html lang="vi">
+    
 <head>
 <meta charset="utF-8"> 
 <meta name="viewport" content= "width=device-width, initial-scale=1, viewport-fit=cover"> 
 <title>MY TO DO LIST</title>
-
+</head>
+    
 <style>
     .title {
         color:#6EC9F0;
@@ -14,30 +16,31 @@
         text-align:center;
     }
     /*Tờ lịch một tuần*/
-    my-schedules.h {
+    .my-schedules h2 {
        color:#CCEB23;
        font-size:40px;
        font-family:Arial, Helvetica, sans-serif;
        font-weight:bold;
        text-align:start;
     }
-    schedule-grid {
+    .schedule-grid {
         display:grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 15px;
     }
-    monday.h {
+    .monday h3 {
         color:#141707;
         font-size:30px;
         font-family:Arial, Helvetica, sans-serif;
         text-align:justify;
     }
-    monday.p {
+    .monday p {
         color:#141707;
         font-size:30px;
         font-family:Arial, Helvetica, sans-serif;
-    
+    }
     
     /*Nhiệm vụ theo ngày*/
-   
 </style>
 
 <body>
@@ -46,48 +49,49 @@
     </header>
 
     <section class="my-schedules">
-        <h>My Shedules</h>
+        <h2>My Shedules</h2>
 
         <div class="schedule-grid">
 
             <div class="monday">
-                <h>Monday</h>
+                <h3>Monday</h3>
                 <p>Coding Learning</p>
-                <p1>Work Out</p1>
+                <p>Work Out</p>
             </div>
 
             <div class="tuesday">
-                <h>Tuesday</h>
+                <h3>Tuesday</h3>
                 <p>English Learning</p>
-                <p1>Doing Contents</p1>
+                <p>Doing Contents</p>
             </div>
 
             <div class="wednesday">
-                <h>Wednesday</h>
+                <h3>Wednesday</h3>
                 <p>None</p>
             </div>
 
             <div class="thursday">
-                <h>Thursday</h>
+                <h3>Thursday</h3>
                 <p>None</p>
             </div>
 
             <div class="friday">
-                <h>Friday</h>
+                <h3>Friday</h3>
                 <p>English Speaking</p>
-                <p1>Work Out</p1>
+                <p>Work Out</p>
             </div>
             
             <div class="saturday">
-                <h>Saturday</h>
+                <h3>Saturday</h3>
                 <p>None</p>
             </div>
 
             <div class="sunday">
-                <h>Sunday</h>
+                <h3>Sunday</h3>
                 <p>None</p>
             </div>
     </section>
+</body>
 
     <section class="my-daily-tasks">
         <h>My Daily Tasks</h>
