@@ -123,12 +123,21 @@
     }
     
     /*Nhiệm vụ theo ngày*/
+    .daily-task-grid {
+        display:grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 20px;
+
+        width:calc(100% - 80px);
+        max-width:1400px;
+        margin:0 0 40px 40px;
+    }
     .my-daily-tasks h2 {
         color:#CCEB23;
-       font-size:60px;
-       font-family:Arial, Helvetica, sans-serif;
-       font-weight:bold;
-       text-align:start;
+        font-size:60px;
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight:bold;
+        text-align:start;
     }
     .my-daily-tasks h3 {
         color:#4dc4e8;
@@ -203,24 +212,26 @@
 
     <section class="my-daily-tasks">
         <h2>My Daily Tasks</h2>
-
-        <div class="day1-task">
-            <h3>Day 1 Task</h3>
-            <ul>
-                <li>Writing 100 english phrases</li>
-                <li>Squat 50</li>
-                <li>Texting 20 messagers</li>
-            </ul>
-        </div>
         
-        <div class="day2-task">
-            <h3>Day 2 Task</h3>
-            <ul>
-                <li>Work Out 30p</li>
-                <li>English Speaking</li>
-                <li>Meeting</li>
-            </ul>
-        </div>
+        <div class="daily-task-grid">
+
+            <div class="day1-task">
+                <h3>Day 1 Task</h3>
+                <ul>
+                    <li>Writing 100 english phrases</li>
+                    <li>Squat 50</li>
+                    <li>Texting 20 messagers</li>
+                </ul>
+            </div>
+        
+            <div class="day2-task">
+                <h3>Day 2 Task</h3>
+                <ul>
+                    <li>Work Out 30p</li>
+                    <li>English Speaking</li>
+                    <li>Meeting</li>
+                </ul>
+            </div>
     </section>
 
     
